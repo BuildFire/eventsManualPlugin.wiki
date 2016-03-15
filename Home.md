@@ -24,4 +24,48 @@ If user choose repeat option then following view appears from which user can cho
 
 ![Widget Event Detail](https://github.com/kmtabish/imageHost/blob/master/Events%20Tech%20Spec%20Doc%20%20%20Google%20Docs5.png)
 
- For sliding effect we are using ![ngTouch](https://docs.angularjs.org/api/ngTouch). For adding     event to phone’s native calendar we need to detect the platform of the device like IOS or android. We can do so by using [Buildfire Api](https://github.com/BuildFire/sdk/wiki/BuildFire-Device-Features) .
+ For sliding effect we are using [ngTouch](https://docs.angularjs.org/api/ngTouch). For adding     event to phone’s native calendar we need to detect the platform of the device like IOS or android. We can do so by using [Buildfire Api](https://github.com/BuildFire/sdk/wiki/BuildFire-Device-Features) .
+
+**Database Schema :**   There will be a tag named “**eventsManualInfo**” and “**eventsManual**” with following schema-    
+
+tag: **eventsManualInfo**
+
+`{`
+ `"content" : {`
+    		 				 	  
+ `},`
+  `"design" : {`
+`"itemDetailsLayout" : "",`
+`"itemDetailsBgImage" : ""`
+   `}`
+`}`
+
+tag: **eventsManual**
+
+`{`
+  `“title” : “”,`
+  `“listImage” : “”,`
+  `“deepLinkUrl” : “”,`
+  `“carouselImages” : [],`
+  `“start” : {},`
+  `“end” : {},`
+  `“isAllDay” : “”,`
+  `“timezone” : “”,`
+  `“timeDisplay” : {},`
+  `“repeat” : {},`
+  `“addressTitle” : “”,`
+  `“address” : {},`
+  `“description”  :””,`
+  `“links” : []`
+`}`
+
+**Miscellaneous references:**
+
+1. [https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore](https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore)
+2. [https://github.com/BuildFire/sdk/wiki/BuildFire-Thumbnail-Component](https://github.com/BuildFire/sdk/wiki/BuildFire-Thumbnail-Component)
+3. [https://github.com/BuildFire/sdk/wiki/Deep-Links](https://github.com/BuildFire/sdk/wiki/Deep-Links)
+4. [https://github.com/BuildFire/sdk/wiki/Spinners](https://github.com/BuildFire/sdk/wiki/Spinners)
+5. [https://github.com/BuildFire/sdk/wiki/How-to-use-Messaging-to-sync-your-Control-to-Widget](https://github.com/BuildFire/sdk/wiki/How-to-use-Messaging-to-sync-your-Control-to-Widget)
+6. [https://github.com/BuildFire/sdk/wiki/How-to-use-Navigation](https://github.com/BuildFire/sdk/wiki/How-to-use-Navigation)
+7. [https://github.com/BuildFire/sdk/wiki/Search-Operators](https://github.com/BuildFire/sdk/wiki/Search-Operators)
+
